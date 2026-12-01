@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>karkadmin – Confidentialité</title>
+  <style>
+    body { font-family: system-ui, sans-serif; max-width: 680px; margin: 3rem auto; padding: 0 1rem; line-height: 1.6; color: #222; }
+    h2 { margin-top: 2rem; }
+    a { color: #1a5fb4; }
+  </style>
+</head>
+<body>
+  <h1>Règles de confidentialité – karkadmin</h1>
+  <p><em>Dernière mise à jour : 1er décembre 2026</em></p>
+
+  <h2>Qui utilise cette application</h2>
+  <p>karkadmin est un outil personnel et auto-hébergé. Son seul utilisateur est son propriétaire,
+  qui l'exécute sur son propre serveur. Aucun service n'est fourni à des tiers.</p>
+
+  <h2>Données Google auxquelles l'application accède</h2>
+  <p>Avec l'autorisation explicite de l'utilisateur (consentement OAuth Google), karkadmin accède au
+  Google Drive de ce même utilisateur, dans le seul but de :</p>
+  <ul>
+    <li>déposer des sauvegardes chiffrées (dépôt restic) dans un dossier dédié ;</li>
+    <li>lister et relire ces sauvegardes pour vérifier leur intégrité ou restaurer des fichiers ;</li>
+    <li>supprimer les anciennes sauvegardes selon la politique de rétention configurée.</li>
+  </ul>
+
+  <h2>Stockage et partage</h2>
+  <ul>
+    <li>Les jetons d'accès Google sont stockés uniquement sur le serveur de l'utilisateur, chiffrés (AES-256-GCM).</li>
+    <li>Aucune donnée n'est transmise, vendue ou partagée avec un tiers, ni utilisée à des fins publicitaires ou d'analyse.</li>
+    <li>Le contenu des sauvegardes est chiffré avant d'être envoyé sur Google Drive.</li>
+  </ul>
+
+  <h2>Utilisation limitée</h2>
+  <p>L'utilisation et le transfert des informations reçues des API Google respectent les
+  <a href="https://developers.google.com/terms/api-services-user-data-policy">Règles relatives aux données utilisateur des services d'API Google</a>,
+  y compris les exigences d'utilisation limitée.</p>
+
+  <h2>Révocation</h2>
+  <p>L'accès peut être retiré à tout moment depuis
+  <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>.
+  Les sauvegardes déjà présentes sur Google Drive restent la propriété de l'utilisateur.</p>
+
+  <h2>Contact</h2>
+  <p>Pour toute question : <em>[ton adresse e-mail]</em></p>
+</body>
+</html>
